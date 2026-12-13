@@ -1,38 +1,51 @@
-# alfred3-workflow-CurrencyConvert
+# Currency Converter for Alfred
 
-This alfred3 workflow can convert prices of fiat and crypto currencies conveniently.
+Converts between about 150 regular currencies and the cryptocurrencies Coinbase lists. No API key or account is needed.
 
-## features
+This is a fork of [jin5354/alfred3-workflow-CurrencyConvert](https://github.com/jin5354/alfred3-workflow-CurrencyConvert).
 
-1. Support 30+ fiat currency units
-2. Support 8600+ of cryptocurrencies
+## Use
 
-## screenshots
+| Type | To |
+|---|---|
+| `cy` | See what one unit of your base currency is worth |
+| `cy 12.5 btc`, `cy 100 yen`, `cy $20` | Convert an amount. Press Enter to copy the result. |
+| `cy-add japan` | Add a currency to your list, by symbol or name |
+| `cy-remove` | Remove a currency from your list |
+| `cy-base` | Change the base currency |
 
-Tap 'cy' to see the latest exchange rate of your base unit. Enter to send the exchange rate to the clipboard.
+An exact symbol match is always listed first. Currencies already in your list still show up in `cy-add`, marked as such.
 
-![screenshots1](screenshots/ss1.png)
+## Install
 
-Tap 'cy', 'cy ccc',  or 'cy Xccc' where X is an amount and ccc is a currency code.
-e.g. 'cy BTC' or 'cy 12BTC' to see the value of Xccc in other currencies. 
-Press Enter ↵  to copy the amount to the clipboard.
+Needs Alfred with the Powerpack, and `/usr/bin/python3`, which comes with Apple's Command Line Tools (`xcode-select --install`).
 
-![screenshots2](screenshots/ss2.png)
+```bash
+./build.sh
+open "Currency Converter.alfredworkflow"
+```
 
-Tap 'cy-add' or 'cy-remove' to customize displayed currency units. You can also search for a currency to add by typing part of the name after 'cy-add'. e.g. 'cy-add mx'.
+## Rates
 
-![screenshots3](screenshots/ss3.png)
+Rates come from Coinbase's public exchange rates endpoint. They are kept for five minutes. With no connection, the last rates are used, and each result shows when its rates were fetched.
 
-Tap 'cy-base' to set base unit.
+To pick up newly listed currencies, run `python3 update_currencies.py` and rebuild.
 
-## todo
+## Test
 
-1. ~~add support for crypto and non-crypto currencies.~~
-2. ~~support different base, with no value (assume 1)~~
-3. Use fixer.io for fiat to fiat; and use cryptocompare.com for crypto to crypto and fiat to crypto
-4. Use short lived local cache for subsequent same currency pair conversions.
-4. Add command to update supported currency info and images.
+```bash
+python3 -m unittest
+```
 
-## license
+## Changes in 3.0
+
+- Uses Coinbase instead of CryptoCompare, which now requires an API key.
+- Drops the thousands of small coins that Coinbase has no rate for.
+- Searches names as well as symbols, and puts exact matches first.
+- Accepts decimal amounts, such as `12.5 btc`.
+- Saves your currency list in Alfred's workflow data folder, so updates no longer reset it.
+- Runs on Python instead of Ruby.
+
+## License
 
 MIT
