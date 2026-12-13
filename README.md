@@ -1,39 +1,51 @@
-# alfred3-workflow-CurrencyConvert
+# Currency Converter for Alfred
 
-This alfred3 workflow can convert currency conveniently.
+Converts between about 150 regular currencies and the cryptocurrencies Coinbase lists. No API key or account is needed.
 
-[Download](https://github.com/jin5354/alfred3-workflow-CurrencyConvert/releases)
+This is a fork of [jin5354/alfred3-workflow-CurrencyConvert](https://github.com/jin5354/alfred3-workflow-CurrencyConvert).
 
-## features
+## Use
 
-1. Support 30+ currency units with fixer.io.
-2. Basic support for sign. e.g.,$,￥,£,etc.
-3. Customizable displayed currency units and base unit.
+| Type | To |
+|---|---|
+| `cy` | See what one unit of your base currency is worth |
+| `cy 12.5 btc`, `cy 100 yen`, `cy $20` | Convert an amount. Press Enter to copy the result. |
+| `cy-add japan` | Add a currency to your list, by symbol or name |
+| `cy-remove` | Remove a currency from your list |
+| `cy-base` | Change the base currency |
 
-## screenshots
+An exact symbol match is always listed first. Currencies already in your list still show up in `cy-add`, marked as such.
 
-Tap 'cy' to see the latest exchange rate of your base unit. Enter to send the exchange rate to the clipboard.
+## Install
 
-![screenshots1](https://raw.githubusercontent.com/jin5354/alfred3-workflow-CurrencyConvert/master/screenshots/ss1.png)
+Needs Alfred with the Powerpack, and `/usr/bin/python3`, which comes with Apple's Command Line Tools (`xcode-select --install`).
 
-Tap 'cy money' to see the exchanged money. Enter to send the amount to the clipboard.
+```bash
+./build.sh
+open "Currency Converter.alfredworkflow"
+```
 
-![screenshots2](https://raw.githubusercontent.com/jin5354/alfred3-workflow-CurrencyConvert/master/screenshots/ss2.png)
+## Rates
 
-Tap 'add-cy' or 'remove-cy' to customize displayed currency units.
+Rates come from Coinbase's public exchange rates endpoint. They are kept for five minutes. With no connection, the last rates are used, and each result shows when its rates were fetched.
 
-![screenshots3](https://raw.githubusercontent.com/jin5354/alfred3-workflow-CurrencyConvert/master/screenshots/ss3.png)
+To pick up newly listed currencies, run `python3 update_currencies.py` and rebuild.
 
-Tap 'base-cy' to set base unit.
+## Test
 
-## todo
+```bash
+python3 -m unittest
+```
 
-1. ~~support more currency units.~~
-2. ~~support currency sign($ etc.)~~
-3. ~~customizable common currency units.~~
+## Changes in 3.0
 
-All done!
+- Uses Coinbase instead of CryptoCompare, which now requires an API key.
+- Drops the thousands of small coins that Coinbase has no rate for.
+- Searches names as well as symbols, and puts exact matches first.
+- Accepts decimal amounts, such as `12.5 btc`.
+- Saves your currency list in Alfred's workflow data folder, so updates no longer reset it.
+- Runs on Python instead of Ruby.
 
-## license
+## License
 
 MIT

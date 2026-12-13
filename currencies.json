@@ -1,0 +1,2802 @@
+[
+ {
+  "symbol": "USD",
+  "name": "United States Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "EUR",
+  "name": "Euro",
+  "type": "fiat"
+ },
+ {
+  "symbol": "JPY",
+  "name": "Japanese Yen",
+  "type": "fiat"
+ },
+ {
+  "symbol": "GBP",
+  "name": "British Pound",
+  "type": "fiat"
+ },
+ {
+  "symbol": "CNY",
+  "name": "Chinese Renminbi Yuan",
+  "type": "fiat"
+ },
+ {
+  "symbol": "CAD",
+  "name": "Canadian Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "AUD",
+  "name": "Australian Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "CHF",
+  "name": "Swiss Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "AED",
+  "name": "United Arab Emirates Dirham",
+  "type": "fiat"
+ },
+ {
+  "symbol": "AFN",
+  "name": "Afghan Afghani",
+  "type": "fiat"
+ },
+ {
+  "symbol": "ALL",
+  "name": "Albanian Lek",
+  "type": "fiat"
+ },
+ {
+  "symbol": "AMD",
+  "name": "Armenian Dram",
+  "type": "fiat"
+ },
+ {
+  "symbol": "ANG",
+  "name": "Netherlands Antillean Gulden",
+  "type": "fiat"
+ },
+ {
+  "symbol": "AOA",
+  "name": "Angolan Kwanza",
+  "type": "fiat"
+ },
+ {
+  "symbol": "ARS",
+  "name": "Argentine Peso",
+  "type": "fiat"
+ },
+ {
+  "symbol": "AWG",
+  "name": "Aruban Florin",
+  "type": "fiat"
+ },
+ {
+  "symbol": "AZN",
+  "name": "Azerbaijani Manat",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BAM",
+  "name": "Bosnia and Herzegovina Convertible Mark",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BBD",
+  "name": "Barbadian Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BDT",
+  "name": "Bangladeshi Taka",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BGN",
+  "name": "Bulgarian Lev",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BHD",
+  "name": "Bahraini Dinar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BIF",
+  "name": "Burundian Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BMD",
+  "name": "Bermudian Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BND",
+  "name": "Brunei Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BOB",
+  "name": "Bolivian Boliviano",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BRL",
+  "name": "Real",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BSD",
+  "name": "Bahamian Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BTN",
+  "name": "Bhutanese Ngultrum",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BWP",
+  "name": "Botswana Pula",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BYN",
+  "name": "Belarusian Ruble",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BZD",
+  "name": "Belize Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "CDF",
+  "name": "Congolese Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "CLP",
+  "name": "Chilean Peso",
+  "type": "fiat"
+ },
+ {
+  "symbol": "COP",
+  "name": "Colombian Peso",
+  "type": "fiat"
+ },
+ {
+  "symbol": "CRC",
+  "name": "Costa Rican Colón",
+  "type": "fiat"
+ },
+ {
+  "symbol": "CUP",
+  "name": "Cuban Peso",
+  "type": "fiat"
+ },
+ {
+  "symbol": "CVE",
+  "name": "Cape Verdean Escudo",
+  "type": "fiat"
+ },
+ {
+  "symbol": "CZK",
+  "name": "Czech Koruna",
+  "type": "fiat"
+ },
+ {
+  "symbol": "DJF",
+  "name": "Djiboutian Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "DKK",
+  "name": "Danish Krone",
+  "type": "fiat"
+ },
+ {
+  "symbol": "DOP",
+  "name": "Dominican Peso",
+  "type": "fiat"
+ },
+ {
+  "symbol": "DZD",
+  "name": "Algerian Dinar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "EGP",
+  "name": "Egyptian Pound",
+  "type": "fiat"
+ },
+ {
+  "symbol": "ETB",
+  "name": "Ethiopian Birr",
+  "type": "fiat"
+ },
+ {
+  "symbol": "FJD",
+  "name": "Fijian Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "FKP",
+  "name": "Falkland Pound",
+  "type": "fiat"
+ },
+ {
+  "symbol": "GEL",
+  "name": "Georgian Lari",
+  "type": "fiat"
+ },
+ {
+  "symbol": "GHS",
+  "name": "Ghanaian Cedi",
+  "type": "fiat"
+ },
+ {
+  "symbol": "GIP",
+  "name": "Gibraltar Pound",
+  "type": "fiat"
+ },
+ {
+  "symbol": "GMD",
+  "name": "Gambian Dalasi",
+  "type": "fiat"
+ },
+ {
+  "symbol": "GNF",
+  "name": "Guinean Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "GTQ",
+  "name": "Guatemalan Quetzal",
+  "type": "fiat"
+ },
+ {
+  "symbol": "GYD",
+  "name": "Guyanese Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "HKD",
+  "name": "Hong Kong Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "HNL",
+  "name": "Honduran Lempira",
+  "type": "fiat"
+ },
+ {
+  "symbol": "HRK",
+  "name": "Croatian Kuna",
+  "type": "fiat"
+ },
+ {
+  "symbol": "HTG",
+  "name": "Haitian Gourde",
+  "type": "fiat"
+ },
+ {
+  "symbol": "HUF",
+  "name": "Hungarian Forint",
+  "type": "fiat"
+ },
+ {
+  "symbol": "IDR",
+  "name": "Indonesian Rupiah",
+  "type": "fiat"
+ },
+ {
+  "symbol": "ILS",
+  "name": "Israeli New Sheqel",
+  "type": "fiat"
+ },
+ {
+  "symbol": "INR",
+  "name": "Indian Rupee",
+  "type": "fiat"
+ },
+ {
+  "symbol": "IQD",
+  "name": "Iraqi Dinar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "IRR",
+  "name": "Iranian Rial",
+  "type": "fiat"
+ },
+ {
+  "symbol": "ISK",
+  "name": "Icelandic Króna",
+  "type": "fiat"
+ },
+ {
+  "symbol": "JMD",
+  "name": "Jamaican Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "JOD",
+  "name": "Jordanian Dinar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "KES",
+  "name": "Kenyan Shilling",
+  "type": "fiat"
+ },
+ {
+  "symbol": "KGS",
+  "name": "Kyrgyzstani Som",
+  "type": "fiat"
+ },
+ {
+  "symbol": "KHR",
+  "name": "Cambodian Riel",
+  "type": "fiat"
+ },
+ {
+  "symbol": "KMF",
+  "name": "Comorian Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "KRW",
+  "name": "South Korean Won",
+  "type": "fiat"
+ },
+ {
+  "symbol": "KWD",
+  "name": "Kuwaiti Dinar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "KYD",
+  "name": "Cayman Islands Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "KZT",
+  "name": "Kazakhstani Tenge",
+  "type": "fiat"
+ },
+ {
+  "symbol": "LAK",
+  "name": "Lao Kip",
+  "type": "fiat"
+ },
+ {
+  "symbol": "LBP",
+  "name": "Lebanese Pound",
+  "type": "fiat"
+ },
+ {
+  "symbol": "LKR",
+  "name": "Sri Lankan Rupee",
+  "type": "fiat"
+ },
+ {
+  "symbol": "LRD",
+  "name": "Liberian Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "LSL",
+  "name": "Lesotho Loti",
+  "type": "fiat"
+ },
+ {
+  "symbol": "LYD",
+  "name": "Libyan Dinar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MAD",
+  "name": "Moroccan Dirham",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MDL",
+  "name": "Moldovan Leu",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MGA",
+  "name": "Malagasy Ariary",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MKD",
+  "name": "Macedonian Denar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MMK",
+  "name": "Myanmar Kyat",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MNT",
+  "name": "Mongolian Tögrög",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MOP",
+  "name": "Macanese Pataca",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MRU",
+  "name": "Mauritanian Ouguiya",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MUR",
+  "name": "Mauritian Rupee",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MVR",
+  "name": "Maldivian Rufiyaa",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MWK",
+  "name": "Malawian Kwacha",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MXN",
+  "name": "Mexican Peso",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MYR",
+  "name": "Malaysian Ringgit",
+  "type": "fiat"
+ },
+ {
+  "symbol": "MZN",
+  "name": "Mozambican Metical",
+  "type": "fiat"
+ },
+ {
+  "symbol": "NAD",
+  "name": "Namibian Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "NGN",
+  "name": "Nigerian Naira",
+  "type": "fiat"
+ },
+ {
+  "symbol": "NIO",
+  "name": "Nicaraguan Córdoba",
+  "type": "fiat"
+ },
+ {
+  "symbol": "NOK",
+  "name": "Norwegian Krone",
+  "type": "fiat"
+ },
+ {
+  "symbol": "NPR",
+  "name": "Nepalese Rupee",
+  "type": "fiat"
+ },
+ {
+  "symbol": "NZD",
+  "name": "New Zealand Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "OMR",
+  "name": "Omani Rial",
+  "type": "fiat"
+ },
+ {
+  "symbol": "PAB",
+  "name": "Panamanian Balboa",
+  "type": "fiat"
+ },
+ {
+  "symbol": "PEN",
+  "name": "Peruvian Sol",
+  "type": "fiat"
+ },
+ {
+  "symbol": "PGK",
+  "name": "Papua New Guinean Kina",
+  "type": "fiat"
+ },
+ {
+  "symbol": "PHP",
+  "name": "Philippine Peso",
+  "type": "fiat"
+ },
+ {
+  "symbol": "PKR",
+  "name": "Pakistani Rupee",
+  "type": "fiat"
+ },
+ {
+  "symbol": "PLN",
+  "name": "Polish Złoty",
+  "type": "fiat"
+ },
+ {
+  "symbol": "PYG",
+  "name": "Paraguayan Guaraní",
+  "type": "fiat"
+ },
+ {
+  "symbol": "QAR",
+  "name": "Qatari Riyal",
+  "type": "fiat"
+ },
+ {
+  "symbol": "RON",
+  "name": "Romanian Leu",
+  "type": "fiat"
+ },
+ {
+  "symbol": "RSD",
+  "name": "Serbian Dinar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "RUB",
+  "name": "Russian Ruble",
+  "type": "fiat"
+ },
+ {
+  "symbol": "RWF",
+  "name": "Rwandan Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SAR",
+  "name": "Saudi Riyal",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SBD",
+  "name": "Solomon Islands Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SCR",
+  "name": "Seychellois Rupee",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SDG",
+  "name": "Sudanese Pound",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SEK",
+  "name": "Swedish Krona",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SGD",
+  "name": "Singapore Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SHP",
+  "name": "Saint Helenian Pound",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SOS",
+  "name": "Somali Shilling",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SRD",
+  "name": "Surinamese Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SSP",
+  "name": "South Sudanese Pound",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SVC",
+  "name": "Salvadoran Colón",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SYP",
+  "name": "Syrian Pound",
+  "type": "fiat"
+ },
+ {
+  "symbol": "SZL",
+  "name": "Swazi Lilangeni",
+  "type": "fiat"
+ },
+ {
+  "symbol": "THB",
+  "name": "Thai Baht",
+  "type": "fiat"
+ },
+ {
+  "symbol": "TJS",
+  "name": "Tajikistani Somoni",
+  "type": "fiat"
+ },
+ {
+  "symbol": "TMT",
+  "name": "Turkmenistani Manat",
+  "type": "fiat"
+ },
+ {
+  "symbol": "TND",
+  "name": "Tunisian Dinar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "TOP",
+  "name": "Tongan Paʻanga",
+  "type": "fiat"
+ },
+ {
+  "symbol": "TRY",
+  "name": "Turkish Lira",
+  "type": "fiat"
+ },
+ {
+  "symbol": "TTD",
+  "name": "Trinidad and Tobago Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "TWD",
+  "name": "New Taiwan Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "TZS",
+  "name": "Tanzanian Shilling",
+  "type": "fiat"
+ },
+ {
+  "symbol": "UAH",
+  "name": "Ukrainian Hryvnia",
+  "type": "fiat"
+ },
+ {
+  "symbol": "UGX",
+  "name": "Ugandan Shilling",
+  "type": "fiat"
+ },
+ {
+  "symbol": "UYU",
+  "name": "Uruguayan Peso",
+  "type": "fiat"
+ },
+ {
+  "symbol": "UZS",
+  "name": "Uzbekistan Som",
+  "type": "fiat"
+ },
+ {
+  "symbol": "VES",
+  "name": "Venezuelan Bolívar Soberano",
+  "type": "fiat"
+ },
+ {
+  "symbol": "VND",
+  "name": "Vietnamese Đồng",
+  "type": "fiat"
+ },
+ {
+  "symbol": "VUV",
+  "name": "Vanuatu Vatu",
+  "type": "fiat"
+ },
+ {
+  "symbol": "WST",
+  "name": "Samoan Tala",
+  "type": "fiat"
+ },
+ {
+  "symbol": "XAF",
+  "name": "Central African Cfa Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "XCD",
+  "name": "East Caribbean Dollar",
+  "type": "fiat"
+ },
+ {
+  "symbol": "XOF",
+  "name": "West African Cfa Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "XPF",
+  "name": "Cfp Franc",
+  "type": "fiat"
+ },
+ {
+  "symbol": "YER",
+  "name": "Yemeni Rial",
+  "type": "fiat"
+ },
+ {
+  "symbol": "ZAR",
+  "name": "South African Rand",
+  "type": "fiat"
+ },
+ {
+  "symbol": "ZMW",
+  "name": "Zambian Kwacha",
+  "type": "fiat"
+ },
+ {
+  "symbol": "BTC",
+  "name": "Bitcoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ETH",
+  "name": "Ethereum",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LTC",
+  "name": "Litecoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BCH",
+  "name": "Bitcoin Cash",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ETC",
+  "name": "Ethereum Classic",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZRX",
+  "name": "0x Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "USDC",
+  "name": "USDC",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BAT",
+  "name": "Basic Attention Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZEC",
+  "name": "Zcash",
+  "type": "crypto"
+ },
+ {
+  "symbol": "XRP",
+  "name": "XRP",
+  "type": "crypto"
+ },
+ {
+  "symbol": "XLM",
+  "name": "Stellar Lumens",
+  "type": "crypto"
+ },
+ {
+  "symbol": "REP",
+  "name": "Augur",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LINK",
+  "name": "Chainlink",
+  "type": "crypto"
+ },
+ {
+  "symbol": "XTZ",
+  "name": "Tezos",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DASH",
+  "name": "Dash",
+  "type": "crypto"
+ },
+ {
+  "symbol": "OXT",
+  "name": "Orchid",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ATOM",
+  "name": "Cosmos",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KNC",
+  "name": "Kyber Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "COMP",
+  "name": "Compound",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ALGO",
+  "name": "Algorand",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BAND",
+  "name": "Band Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "NMR",
+  "name": "Numeraire",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CGLD",
+  "name": "Celo",
+  "type": "crypto"
+ },
+ {
+  "symbol": "UMA",
+  "name": "UMA",
+  "type": "crypto"
+ },
+ {
+  "symbol": "YFI",
+  "name": "yearn.finance",
+  "type": "crypto"
+ },
+ {
+  "symbol": "UNI",
+  "name": "Uniswap",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CVC",
+  "name": "Civic",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MANA",
+  "name": "Decentraland",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DNT",
+  "name": "district0x",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FIL",
+  "name": "Filecoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AAVE",
+  "name": "Aave",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BNT",
+  "name": "Bancor Network Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SNX",
+  "name": "Synthetix Network Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GRT",
+  "name": "The Graph",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SUSHI",
+  "name": "SushiSwap",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SKL",
+  "name": "SKALE",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ADA",
+  "name": "Cardano",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CRV",
+  "name": "Curve DAO Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ANKR",
+  "name": "Ankr",
+  "type": "crypto"
+ },
+ {
+  "symbol": "NKN",
+  "name": "NKN",
+  "type": "crypto"
+ },
+ {
+  "symbol": "OGN",
+  "name": "Origin Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "1INCH",
+  "name": "1inch",
+  "type": "crypto"
+ },
+ {
+  "symbol": "USDT",
+  "name": "Tether",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CTSI",
+  "name": "Cartesi",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TRB",
+  "name": "Tellor",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RLC",
+  "name": "iExec RLC",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ICP",
+  "name": "Internet Computer",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DOGE",
+  "name": "Dogecoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MLN",
+  "name": "Enzyme",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GTC",
+  "name": "Gitcoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AMP",
+  "name": "Amp",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DOT",
+  "name": "Polkadot",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SOL",
+  "name": "Solana",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CHZ",
+  "name": "Chiliz",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LPT",
+  "name": "Livepeer",
+  "type": "crypto"
+ },
+ {
+  "symbol": "QNT",
+  "name": "Quant",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MASK",
+  "name": "Mask Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PAX",
+  "name": "Paxos Standard",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FET",
+  "name": "Artificial Superintelligence Alliance",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FARM",
+  "name": "Harvest Finance",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ACH",
+  "name": "Alchemy Pay",
+  "type": "crypto"
+ },
+ {
+  "symbol": "REQ",
+  "name": "Request",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AXS",
+  "name": "Axie Infinity",
+  "type": "crypto"
+ },
+ {
+  "symbol": "COTI",
+  "name": "COTI",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RAD",
+  "name": "Radworks",
+  "type": "crypto"
+ },
+ {
+  "symbol": "XYO",
+  "name": "XYO",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BTRST",
+  "name": "Braintrust",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZEN",
+  "name": "Horizen",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SHIB",
+  "name": "SHIBA INU",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AGLD",
+  "name": "Adventure Gold",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AVAX",
+  "name": "Avalanche",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RARI",
+  "name": "Rarible",
+  "type": "crypto"
+ },
+ {
+  "symbol": "JASMY",
+  "name": "Jasmy",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PERP",
+  "name": "Perpetual Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ARPA",
+  "name": "ARPA Chain",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AUCTION",
+  "name": "Bounce Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ASM",
+  "name": "Assemble AI",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KRL",
+  "name": "Kryll",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LCX",
+  "name": "LCX",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TRAC",
+  "name": "OriginTrail",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CRO",
+  "name": "Cronos",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SUKU",
+  "name": "SUKU",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ENS",
+  "name": "Ethereum Name Service",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ALCX",
+  "name": "Alchemix",
+  "type": "crypto"
+ },
+ {
+  "symbol": "POWR",
+  "name": "Powerledger",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BICO",
+  "name": "BICONOMY (BICO)",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FOX",
+  "name": "Shapeshift FOX Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SUPER",
+  "name": "SuperVerse",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SPELL",
+  "name": "Spell Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "POLS",
+  "name": "Polkastarter",
+  "type": "crypto"
+ },
+ {
+  "symbol": "API3",
+  "name": "Api3",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GODS",
+  "name": "Gods Unchained",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MDT",
+  "name": "Measurable Data Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "IMX",
+  "name": "Immutable",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BLZ",
+  "name": "Bluzelle",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GFI",
+  "name": "Goldfinch Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LQTY",
+  "name": "Liquity",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PRO",
+  "name": "Propy",
+  "type": "crypto"
+ },
+ {
+  "symbol": "INV",
+  "name": "Inverse Finance",
+  "type": "crypto"
+ },
+ {
+  "symbol": "NCT",
+  "name": "PolySwarm",
+  "type": "crypto"
+ },
+ {
+  "symbol": "STX",
+  "name": "Stacks",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SHPING",
+  "name": "SHPING",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CTX",
+  "name": "Cryptex Finance",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PLU",
+  "name": "Pluton",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DIA",
+  "name": "DIA",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ORCA",
+  "name": "Orca",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FIDA",
+  "name": "Bonfida",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AVT",
+  "name": "Aventus",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ALICE",
+  "name": "MyNeighborAlice",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AERGO",
+  "name": "Aergo",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AIOZ",
+  "name": "AIOZ Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "HIGH",
+  "name": "Highstreet",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GLM",
+  "name": "Golem",
+  "type": "crypto"
+ },
+ {
+  "symbol": "APE",
+  "name": "ApeCoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MINA",
+  "name": "Mina",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ROSE",
+  "name": "Oasis Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GMT",
+  "name": "STEPN",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GST",
+  "name": "Green Satoshi Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FLOW",
+  "name": "Flow",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SAND",
+  "name": "The Sandbox",
+  "type": "crypto"
+ },
+ {
+  "symbol": "OP",
+  "name": "Optimism",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KSM",
+  "name": "Kusama",
+  "type": "crypto"
+ },
+ {
+  "symbol": "C98",
+  "name": "Coin98",
+  "type": "crypto"
+ },
+ {
+  "symbol": "INDEX",
+  "name": "Index Cooperative",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FORT",
+  "name": "Forta",
+  "type": "crypto"
+ },
+ {
+  "symbol": "POND",
+  "name": "Marlin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ALEPH",
+  "name": "Aleph Cloud",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MATH",
+  "name": "MATH",
+  "type": "crypto"
+ },
+ {
+  "symbol": "HOPR",
+  "name": "HOPR",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ELA",
+  "name": "Elastos",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DEXT",
+  "name": "DEXTools",
+  "type": "crypto"
+ },
+ {
+  "symbol": "METIS",
+  "name": "Metis",
+  "type": "crypto"
+ },
+ {
+  "symbol": "XCN",
+  "name": "Onyxcoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BOBA",
+  "name": "Boba Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AST",
+  "name": "AirSwap",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SWFTC",
+  "name": "SwftCoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GNO",
+  "name": "Gnosis",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ABT",
+  "name": "Arcblock",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RARE",
+  "name": "SuperRare",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CELR",
+  "name": "Celer Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CBETH",
+  "name": "Coinbase Wrapped Staked ETH",
+  "type": "crypto"
+ },
+ {
+  "symbol": "NEAR",
+  "name": "NEAR Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AURORA",
+  "name": "Aurora",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CVX",
+  "name": "Convex Finance",
+  "type": "crypto"
+ },
+ {
+  "symbol": "OCEAN",
+  "name": "Ocean Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PUNDIX",
+  "name": "Pundi X (New)",
+  "type": "crypto"
+ },
+ {
+  "symbol": "INJ",
+  "name": "Injective",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PNG",
+  "name": "Pangolin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "00",
+  "name": "00 Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ILV",
+  "name": "Illuvium",
+  "type": "crypto"
+ },
+ {
+  "symbol": "HBAR",
+  "name": "Hedera",
+  "type": "crypto"
+ },
+ {
+  "symbol": "APT",
+  "name": "Aptos",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WAXL",
+  "name": "Wrapped Axelar",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MSOL",
+  "name": "Marinade Staked SOL",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MNDE",
+  "name": "Marinade",
+  "type": "crypto"
+ },
+ {
+  "symbol": "HFT",
+  "name": "Hashflow",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LDO",
+  "name": "Lido DAO Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "QI",
+  "name": "BENQI",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GHST",
+  "name": "Aavegotchi",
+  "type": "crypto"
+ },
+ {
+  "symbol": "EGLD",
+  "name": "MultiversX",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MAGIC",
+  "name": "MAGIC",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RPL",
+  "name": "Rocket Pool",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KAVA",
+  "name": "Kava",
+  "type": "crypto"
+ },
+ {
+  "symbol": "T",
+  "name": "Threshold",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AUDIO",
+  "name": "Audius",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AXL",
+  "name": "Axelar",
+  "type": "crypto"
+ },
+ {
+  "symbol": "VOXEL",
+  "name": "Voxies",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BLUR",
+  "name": "Blur",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ACS",
+  "name": "Access",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PRIME",
+  "name": "Echelon Prime",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LSETH",
+  "name": "Liquid Staked ETH",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ARB",
+  "name": "Arbitrum",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FLR",
+  "name": "Flare",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DIMO",
+  "name": "DIMO",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SPA",
+  "name": "Sperax",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SUI",
+  "name": "SUI",
+  "type": "crypto"
+ },
+ {
+  "symbol": "OSMO",
+  "name": "Osmosis",
+  "type": "crypto"
+ },
+ {
+  "symbol": "HNT",
+  "name": "Helium",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SEI",
+  "name": "Sei",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PYUSD",
+  "name": "PayPal USD",
+  "type": "crypto"
+ },
+ {
+  "symbol": "VET",
+  "name": "vechain",
+  "type": "crypto"
+ },
+ {
+  "symbol": "VTHO",
+  "name": "VeThor Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "VARA",
+  "name": "Vara",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BIGTIME",
+  "name": "Big Time",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TIA",
+  "name": "Celestia",
+  "type": "crypto"
+ },
+ {
+  "symbol": "JTO",
+  "name": "Jito",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BONK",
+  "name": "Bonk",
+  "type": "crypto"
+ },
+ {
+  "symbol": "HONEY",
+  "name": "Hivemapper",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ONDO",
+  "name": "Ondo",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZETA",
+  "name": "Zetachain",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AERO",
+  "name": "Aerodrome Finance",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RENDER",
+  "name": "Render",
+  "type": "crypto"
+ },
+ {
+  "symbol": "STRK",
+  "name": "Starknet Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AKT",
+  "name": "Akash Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ARKM",
+  "name": "Arkham",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SHDW",
+  "name": "Shadow Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KARRAT",
+  "name": "Karrat",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SAFE",
+  "name": "Safe",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DRIFT",
+  "name": "Drift Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZRO",
+  "name": "LayerZero",
+  "type": "crypto"
+ },
+ {
+  "symbol": "EURC",
+  "name": "EURC",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CORECHAIN",
+  "name": "Core",
+  "type": "crypto"
+ },
+ {
+  "symbol": "A8",
+  "name": "Ancient8",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LRDS",
+  "name": "Blocklords",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SD",
+  "name": "Stader",
+  "type": "crypto"
+ },
+ {
+  "symbol": "G",
+  "name": "Gravity",
+  "type": "crypto"
+ },
+ {
+  "symbol": "POL",
+  "name": "Polygon Ecosystem Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ALEO",
+  "name": "Aleo",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZK",
+  "name": "ZKsync",
+  "type": "crypto"
+ },
+ {
+  "symbol": "COW",
+  "name": "CoW Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WELL",
+  "name": "Moonwell",
+  "type": "crypto"
+ },
+ {
+  "symbol": "EIGEN",
+  "name": "EigenCloud",
+  "type": "crypto"
+ },
+ {
+  "symbol": "IO",
+  "name": "io.net",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DEGEN",
+  "name": "Degen",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SWELL",
+  "name": "SWELL",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PEPE",
+  "name": "Pepe",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WIF",
+  "name": "dogwifhat",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FLOKI",
+  "name": "FLOKI",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MOODENG",
+  "name": "Moo Deng",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MOG",
+  "name": "Mog Coin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ME",
+  "name": "Magic Eden",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GIGA",
+  "name": "Gigachad",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TURBO",
+  "name": "Turbo",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PRCL",
+  "name": "Parcl",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PNUT",
+  "name": "Peanut the Squirrel",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TRUMP",
+  "name": "OFFICIAL TRUMP",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TOSHI",
+  "name": "Toshi",
+  "type": "crypto"
+ },
+ {
+  "symbol": "VVV",
+  "name": "Venice Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ETHFI",
+  "name": "ether.fi",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BERA",
+  "name": "Berachain",
+  "type": "crypto"
+ },
+ {
+  "symbol": "B3",
+  "name": "B3 (Base)",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PENGU",
+  "name": "Pudgy Penguins",
+  "type": "crypto"
+ },
+ {
+  "symbol": "POPCAT",
+  "name": "Popcat (SOL)",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TAO",
+  "name": "Bittensor",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KAITO",
+  "name": "Kaito",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PYTH",
+  "name": "Pyth Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MORPHO",
+  "name": "Morpho",
+  "type": "crypto"
+ },
+ {
+  "symbol": "REZ",
+  "name": "Renzo",
+  "type": "crypto"
+ },
+ {
+  "symbol": "COOKIE",
+  "name": "Cookie DAO",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RED",
+  "name": "Redstone",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ATH",
+  "name": "Aethir",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SYRUP",
+  "name": "Maple Finance",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FAI",
+  "name": "Freysa",
+  "type": "crypto"
+ },
+ {
+  "symbol": "L3",
+  "name": "Layer3",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ALT",
+  "name": "Altlayer",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PENDLE",
+  "name": "Pendle",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DOGINME",
+  "name": "doginme",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KEYCAT",
+  "name": "Keyboard Cat",
+  "type": "crypto"
+ },
+ {
+  "symbol": "EDGE",
+  "name": "Definitive",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PROMPT",
+  "name": "Wayfinder",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KERNEL",
+  "name": "KernelDAO",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RSR",
+  "name": "Reserve Rights",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CLANKER",
+  "name": "tokenbot",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZORA",
+  "name": "Zora",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WLD",
+  "name": "Worldcoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MANTLE",
+  "name": "Mantle",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PAXG",
+  "name": "PAX Gold",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SXT",
+  "name": "Space and Time",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LA",
+  "name": "Lagrange",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ENA",
+  "name": "Ethena",
+  "type": "crypto"
+ },
+ {
+  "symbol": "HOME",
+  "name": "Defi App",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FARTCOIN",
+  "name": "Fartcoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SQD",
+  "name": "Subsquid",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CAKE",
+  "name": "PancakeSwap",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SPK",
+  "name": "Spark",
+  "type": "crypto"
+ },
+ {
+  "symbol": "S",
+  "name": "Sonic",
+  "type": "crypto"
+ },
+ {
+  "symbol": "NEWT",
+  "name": "Newton",
+  "type": "crypto"
+ },
+ {
+  "symbol": "W",
+  "name": "Wormhole",
+  "type": "crypto"
+ },
+ {
+  "symbol": "USDS",
+  "name": "USDS",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SKY",
+  "name": "Sky",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PUMP",
+  "name": "Pump.fun",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ERA",
+  "name": "Caldera",
+  "type": "crypto"
+ },
+ {
+  "symbol": "JITOSOL",
+  "name": "Jito Staked SOL",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MPLX",
+  "name": "Metaplex",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TREE",
+  "name": "Treehouse",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BNKR",
+  "name": "BankrCoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BIO",
+  "name": "Bio Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RSC",
+  "name": "ResearchCoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PROVE",
+  "name": "Succinct",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TOWNS",
+  "name": "Towns Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MAMO",
+  "name": "Mamo",
+  "type": "crypto"
+ },
+ {
+  "symbol": "EUL",
+  "name": "Euler",
+  "type": "crypto"
+ },
+ {
+  "symbol": "COSMOSDYDX",
+  "name": "DYDX",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WCT",
+  "name": "WalletConnect Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "USELESS",
+  "name": "Useless Coin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SAPIEN",
+  "name": "Sapien",
+  "type": "crypto"
+ },
+ {
+  "symbol": "USD1",
+  "name": "World Liberty Financial USD",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WLFI",
+  "name": "World Liberty Financial",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AWE",
+  "name": "Awe",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FLOCK",
+  "name": "Flock",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SPX",
+  "name": "SPX6900",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AVNT",
+  "name": "Veranta",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LAYER",
+  "name": "Solayer",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KMNO",
+  "name": "Kamino",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DOLO",
+  "name": "Dolomite",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZKC",
+  "name": "Boundless",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BARD",
+  "name": "Lombard",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CFG",
+  "name": "Centrifuge",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TROLL",
+  "name": "TROLL",
+  "type": "crypto"
+ },
+ {
+  "symbol": "XAN",
+  "name": "Anoma",
+  "type": "crypto"
+ },
+ {
+  "symbol": "XSGD",
+  "name": "XSGD",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AUDD",
+  "name": "Australian Digital Dollar",
+  "type": "crypto"
+ },
+ {
+  "symbol": "NOICE",
+  "name": "Noice",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LINEA",
+  "name": "Linea",
+  "type": "crypto"
+ },
+ {
+  "symbol": "YB",
+  "name": "Yield Basis",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RECALL",
+  "name": "Recall Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "2Z",
+  "name": "DoubleZero",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KTA",
+  "name": "Keeta",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BNB",
+  "name": "BNB",
+  "type": "crypto"
+ },
+ {
+  "symbol": "APR",
+  "name": "aPriori",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MET",
+  "name": "Meteora",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DBR",
+  "name": "deBridge",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KITE",
+  "name": "Kite",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TRUST",
+  "name": "Intuition",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ALLO",
+  "name": "Allora",
+  "type": "crypto"
+ },
+ {
+  "symbol": "NOM",
+  "name": "Nomina",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SUP",
+  "name": "Superfluid",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TON",
+  "name": "Toncoin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ASTER",
+  "name": "Aster",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BOBBOB",
+  "name": "BOB (Build on Bitcoin)",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MON",
+  "name": "Monad",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WMTX",
+  "name": "World Mobile Token",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FLUID",
+  "name": "Fluid",
+  "type": "crypto"
+ },
+ {
+  "symbol": "IRYS",
+  "name": "Irys",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RLS",
+  "name": "Rayls",
+  "type": "crypto"
+ },
+ {
+  "symbol": "XPL",
+  "name": "Plasma",
+  "type": "crypto"
+ },
+ {
+  "symbol": "JUPITER",
+  "name": "Jupiter",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WET",
+  "name": "Humidifi",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PLUME",
+  "name": "Plume",
+  "type": "crypto"
+ },
+ {
+  "symbol": "HYPER",
+  "name": "Hyperlane",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BEAM",
+  "name": "Beam",
+  "type": "crypto"
+ },
+ {
+  "symbol": "THQ",
+  "name": "Theoriq",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZKP",
+  "name": "zkPass",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BREV",
+  "name": "Brevis",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RAY",
+  "name": "Raydium",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LIGHTER",
+  "name": "Lighter",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FUN1",
+  "name": "Sport.fun",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ELSA",
+  "name": "Elsa",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SKR",
+  "name": "Seeker",
+  "type": "crypto"
+ },
+ {
+  "symbol": "FIGHT",
+  "name": "FIGHT",
+  "type": "crypto"
+ },
+ {
+  "symbol": "IMU",
+  "name": "ImmuneFi",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SENT",
+  "name": "Sentient",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BIRB",
+  "name": "Moonbirds",
+  "type": "crypto"
+ },
+ {
+  "symbol": "INX",
+  "name": "Infinex",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ZAMA",
+  "name": "Zama",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TRIA",
+  "name": "TRIA",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DOOD",
+  "name": "Doodles",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RNBW",
+  "name": "Rainbow",
+  "type": "crypto"
+ },
+ {
+  "symbol": "HYPE",
+  "name": "Hyperliquid",
+  "type": "crypto"
+ },
+ {
+  "symbol": "UP",
+  "name": "Superform",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DEEP",
+  "name": "DeepBook",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RAVE",
+  "name": "RaveDAO",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WAL",
+  "name": "Walrus",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AZTEC",
+  "name": "Aztec",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ESP",
+  "name": "Espresso",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GWEI",
+  "name": "ETHGas",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ROBO",
+  "name": "Fabric Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "OPN",
+  "name": "OPINION",
+  "type": "crypto"
+ },
+ {
+  "symbol": "LMTS",
+  "name": "Limitless",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KAT",
+  "name": "Katana",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PRL",
+  "name": "Perle",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ICNT",
+  "name": "Impossible Cloud Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BASED1",
+  "name": "Based One",
+  "type": "crypto"
+ },
+ {
+  "symbol": "EDGEX",
+  "name": "edgeX",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MEZO",
+  "name": "Mezo",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CHECK",
+  "name": "Checkmate",
+  "type": "crypto"
+ },
+ {
+  "symbol": "OPG",
+  "name": "OpenGradient",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CHIP",
+  "name": "USD.AI",
+  "type": "crypto"
+ },
+ {
+  "symbol": "SIGN",
+  "name": "Sign",
+  "type": "crypto"
+ },
+ {
+  "symbol": "TGBP",
+  "name": "Tokenised GBP",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DIEM",
+  "name": "Diem",
+  "type": "crypto"
+ },
+ {
+  "symbol": "USDF",
+  "name": "USDF",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BLEND",
+  "name": "Fluent",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PROS",
+  "name": "Pharos",
+  "type": "crypto"
+ },
+ {
+  "symbol": "VIRTUAL",
+  "name": "Virtuals Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AI",
+  "name": "Gensyn",
+  "type": "crypto"
+ },
+ {
+  "symbol": "MEGA",
+  "name": "MegaETH",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BILL",
+  "name": "Billions Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "KAIO",
+  "name": "Kaio",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WRON",
+  "name": "Wrapped Ronin",
+  "type": "crypto"
+ },
+ {
+  "symbol": "NEX",
+  "name": "Nexus",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CTR",
+  "name": "Citrea",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DRV",
+  "name": "Derive",
+  "type": "crypto"
+ },
+ {
+  "symbol": "META",
+  "name": "MetaDAO",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ONED",
+  "name": "ONED USD",
+  "type": "crypto"
+ },
+ {
+  "symbol": "O",
+  "name": "o1.exchange",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RE",
+  "name": "RE",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ARX",
+  "name": "Arcium",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GEOD",
+  "name": "Geodnet",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CAP",
+  "name": "Cap",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GROVE",
+  "name": "Grove",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GRVT",
+  "name": "Grvt",
+  "type": "crypto"
+ },
+ {
+  "symbol": "ALIGN",
+  "name": "Aligned",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BASECAT",
+  "name": "Basecat",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DRB",
+  "name": "DebtReliefBot",
+  "type": "crypto"
+ },
+ {
+  "symbol": "GRASS",
+  "name": "Grass",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CP",
+  "name": "Cluster Protocol",
+  "type": "crypto"
+ },
+ {
+  "symbol": "BLUECHIP",
+  "name": "BLUE CHIP",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CT",
+  "name": "Concrete",
+  "type": "crypto"
+ },
+ {
+  "symbol": "OUSD",
+  "name": "OpenUSD",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PONS",
+  "name": "Pons",
+  "type": "crypto"
+ },
+ {
+  "symbol": "DATA",
+  "name": "Data Network",
+  "type": "crypto"
+ },
+ {
+  "symbol": "WHUF",
+  "name": "Ethos",
+  "type": "crypto"
+ },
+ {
+  "symbol": "AXIS",
+  "name": "Axis Robotics",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RITUAL",
+  "name": "Ritual",
+  "type": "crypto"
+ },
+ {
+  "symbol": "STABLE",
+  "name": "Stable",
+  "type": "crypto"
+ },
+ {
+  "symbol": "RLUSD",
+  "name": "Ripple USD",
+  "type": "crypto"
+ },
+ {
+  "symbol": "CARD",
+  "name": "Collector Crypt",
+  "type": "crypto"
+ },
+ {
+  "symbol": "PEARL",
+  "name": "Pearl",
+  "type": "crypto"
+ }
+]

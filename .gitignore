@@ -1,2 +1,7 @@
+.idea/
+*.iml
 
-vendor/cache/alfred-3_workflow-0.1.0.gem
+__pycache__/
+*.pyc
+
+*.alfredworkflow
