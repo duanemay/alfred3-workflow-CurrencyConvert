@@ -4,18 +4,15 @@ require 'json'
 
 output = Hash["items" => []]
 data = JSON.parse(File.read('data.json'))
-base = data['base']
-units = data['units']
+desiredUnits = data['units']
 
-uri = URI("http://api.fixer.io/latest?base=#{base}")
-result = JSON.parse(Net::HTTP.get(uri))
-result['rates'].each do |key, value|
+desiredUnits.each do |desiredUnit|
     temp = Hash[
-        "title" => "#{key}",
+        "title" => desiredUnit,
         "icon" => Hash[
-            "path" => "flags/#{key}.png"
+            "path" => "icons/#{desiredUnit}.png"
         ],
-        "arg" => "#{key}"
+        "arg" => "#{desiredUnit}"
     ]
     output["items"].push(temp)
 end

@@ -7,17 +7,29 @@ data = JSON.parse(File.read('data.json'))
 base = data['base']
 units = data['units']
 
-uri = URI("http://api.fixer.io/latest?base=#{base}")
-result = JSON.parse(Net::HTTP.get(uri))
-result['rates'].each do |key, value|
-    if !units.include?(key)
+if !ARGV.empty?
+    str = ARGV[0].lstrip.gsub('$', 'usd').gsub('¥', 'jpy').gsub('£', 'gbp').gsub('€', 'eur').downcase()
+else
+    str = ""
+end
+
+currencies = JSON.parse(File.read('currencies.json')) || []
+# currencies = currencies.sort { |x, y| x["cap"].to_i <=> y["cap"].to_i }
+currencies = currencies.sort_by { |x| [x["cap"].to_i] }.reverse
+
+currencies.each do |item|
+    if !(str.empty?) && !( item['symbol'].downcase().include?(str) || item['symbol'].downcase().include?(str) )
+         next
+    end
+
+    if !units.include?(item['symbol'])
         temp = Hash[
-            "title" => "#{key}",
-            "subtitle" => "#{base} : #{key} = 1 : #{value.round(4)} Last Update: #{result["date"]}",
+            "title" => "#{item['name']}",
+            "subtitle" => "#{item['symbol']}",
             "icon" => Hash[
-                "path" => "flags/#{key}.png"
+                "path" => "icons/#{item['symbol']}.png"
             ],
-            "arg" => "#{key}"
+            "arg" => "#{item['symbol']}"
         ]
         output["items"].push(temp)
     end

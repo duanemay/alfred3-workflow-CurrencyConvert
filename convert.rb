@@ -2,60 +2,62 @@ require 'net/http'
 require 'uri'
 require 'json'
 
-hasARGV = false
-
-if !ARGV.empty? 
-    hasARGV = true
-end
-
 output = Hash["items" => []]
 data = JSON.parse(File.read('data.json'))
-base = data['base']
-units = data['units']
+defaultBase = data['base']
+desiredUnits = data['units']
 
-if hasARGV
-    str = ARGV[0].lstrip.gsub('$', 'usd').gsub('￥', 'cny').gsub('¥', 'jpy').gsub('£', 'gbp').gsub('€', 'eur')
-    num = str.match(/^\d+/)
-    cy = str.match(/[a-zA-Z]{3}/)
-    if str.empty? || num.nil? || cy.nil?
-        temp = Hash[
-            "title" => 'No result',
-            "icon" => Hash[
-                "path" => 'icon.png'
-            ]
-        ]
-        output["items"].push(temp)
-    else
-        num = num[0]
-        cy = cy[0].upcase
-        uri = URI("http://api.fixer.io/latest?base=#{cy}&symbols=#{units.join(',')}")
-        result = JSON.parse(Net::HTTP.get(uri))
-        result['rates'].each do |key, value|
-            temp = Hash[
-                "title" => "#{(num.to_i*value).round(2)} #{key}",
-                "subtitle" => "#{cy} : #{key} = 1 : #{value.round(4)} (Last Update: #{result["date"]})",
-                "icon" => Hash[
-                    "path" => "flags/#{key}.png"
-                ],
-                "arg" => "#{(num.to_i*value).round(2)}"
-            ]
-            output["items"].push(temp)
-        end
-    end
+if !ARGV.empty?
+    str = ARGV[0].lstrip.gsub('$', 'usd').gsub('¥', 'jpy').gsub('£', 'gbp').gsub('€', 'eur')
 else
-    uri = URI("http://api.fixer.io/latest?base=#{base}&symbols=#{units.join(',')}")
-    result = JSON.parse(Net::HTTP.get(uri))
-    result['rates'].each do |key, value|
-        temp = Hash[
-            "title" => "#{base} : #{key} = 1 : #{value.round(4)} ",
-            "subtitle" => "Last Update: #{result["date"]}",
-            "icon" => Hash[
-                "path" => "flags/#{key}.png"
-            ],
-            "arg" => "#{value.round(4)}"
-        ]
-        output["items"].push(temp)
+    str = ""
+end
+
+num = str.match(/^\d+/) || 1
+num = num[0]
+baseCurrency = str.match(/[a-zA-Z]{3,4}/)
+baseCurrency = baseCurrency ? baseCurrency[0].upcase : defaultBase
+
+uri = URI("https://min-api.cryptocompare.com/data/price?fsym=#{baseCurrency}&tsyms=#{desiredUnits.join(',')}")
+result = JSON.parse(Net::HTTP.get(uri))
+result.each do |toCurrency, value|
+    if baseCurrency === toCurrency
+        next
     end
+
+    rate = "%g" % ("%.8f" % value)
+    invRate = 1/value
+    invRate = "%.8f" % invRate
+
+    if num === 1
+        title =  "1 #{baseCurrency} = #{rate} #{toCurrency}"
+        subtitle = "1 #{toCurrency} = #{invRate} #{baseCurrency}"
+    else
+        amount = num.to_i*value
+        amount = "%.8f" % amount
+
+        title = "#{amount} #{toCurrency}"
+        subtitle = "Rate: 1 #{baseCurrency} = #{rate} #{toCurrency}; 1 #{toCurrency} = #{invRate} #{baseCurrency}"
+    end
+
+    temp = Hash[
+        "title" => title,
+        "subtitle" => subtitle,
+        "icon" => Hash[
+            "path" => "icons/#{toCurrency}.png"
+        ],
+        "arg" => "#{amount}"
+    ]
+    output["items"].push(temp)
 end
 
 print output.to_json
+
+def format_number(number)
+  rounded = (number*100).to_i / 100.0
+  if number == rounded
+    printf "%.02f\n", number
+  else
+    printf "%g\n", number
+  end
+end
