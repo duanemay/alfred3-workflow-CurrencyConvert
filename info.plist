@@ -142,7 +142,9 @@
 				<key>runningsubtext</key>
 				<string>Getting rates...</string>
 				<key>script</key>
-				<string>/usr/bin/python3 currency.py convert "$1"</string>
+				<string>/bin/bash ./update.sh &lt;/dev/null &gt;/dev/null 2&gt;&amp;1 &amp;
+
+/usr/bin/python3 currency.py convert "$1"</string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
@@ -241,7 +243,9 @@
 				<key>runningsubtext</key>
 				<string>Searching...</string>
 				<key>script</key>
-				<string>/usr/bin/python3 currency.py list-add "$1"</string>
+				<string>/bin/bash ./update.sh &lt;/dev/null &gt;/dev/null 2&gt;&amp;1 &amp;
+
+/usr/bin/python3 currency.py list-add "$1"</string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
@@ -334,7 +338,9 @@
 				<key>runningsubtext</key>
 				<string>Searching...</string>
 				<key>script</key>
-				<string>/usr/bin/python3 currency.py list-remove "$1"</string>
+				<string>/bin/bash ./update.sh &lt;/dev/null &gt;/dev/null 2&gt;&amp;1 &amp;
+
+/usr/bin/python3 currency.py list-remove "$1"</string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
@@ -427,7 +433,9 @@
 				<key>runningsubtext</key>
 				<string>Searching...</string>
 				<key>script</key>
-				<string>/usr/bin/python3 currency.py list-base "$1"</string>
+				<string>/bin/bash ./update.sh &lt;/dev/null &gt;/dev/null 2&gt;&amp;1 &amp;
+
+/usr/bin/python3 currency.py list-base "$1"</string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>

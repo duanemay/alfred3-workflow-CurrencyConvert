@@ -4,5 +4,5 @@ set -euo pipefail
 cd "$(dirname "$0")"
 out="Currency Converter.alfredworkflow"
 rm -f "$out"
-zip -qr "$out" info.plist ./*.png icons currency.py rates.py currencies.json
+zip -qr "$out" info.plist ./*.png icons currency.py rates.py currencies.json update.sh
 echo "Built $out"
