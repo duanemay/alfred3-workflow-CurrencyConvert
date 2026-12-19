@@ -599,7 +599,7 @@ Rates come from Coinbase's public API and are kept for five minutes. No API key 
 	<key>userconfigurationconfig</key>
 	<array/>
 	<key>version</key>
-	<string>3.0.0</string>
+	<string>3.0.1</string>
 	<key>webaddress</key>
 	<string>www.404forest.com</string>
 </dict>
